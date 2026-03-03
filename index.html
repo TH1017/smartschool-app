@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartSchool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="login-screen">
+    <h2>SmartSchool</h2>
+    <input type="password" id="password" placeholder="パスワードを入力">
+    <button onclick="login()">ログイン</button>
+    <p id="error"></p>
+  </div>
+
+  <div id="main-screen" class="hidden">
+    <div class="tabs">
+      <button onclick="showTab('timetable')">時間割</button>
+      <button onclick="showTab('events')">年間行事</button>
+      <button onclick="showTab('todo')">タスク管理</button>
+    </div>
+
+    <div id="timetable" class="tab-content"></div>
+
+    <div id="events" class="tab-content hidden">
+      <img src="events.jpg" alt="年間行事予定" class="event-img">
+    </div>
+
+    <div id="todo" class="tab-content hidden">
+      <input type="text" id="todo-input" placeholder="タスク">
+      <button onclick="addTodo()">追加</button>
+      <ul id="todo-list"></ul>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
